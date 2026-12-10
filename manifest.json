@@ -4,7 +4,7 @@
   "name": "retro-wall",
   "version": "1.0.0",
   "author": "PacAnimal",
-  "description": "retro-wall's live scenes as backgrounds: pick one in the background picker and it moves, with the machine's readings in it",
+  "description": "retro-wall's live scenes as backgrounds: pick one in the background picker and it moves, showing the machine's CPU, memory, disks and network",
   "kinds": [
     "service"
   ],
